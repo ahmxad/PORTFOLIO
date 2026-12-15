@@ -1,11 +1,8 @@
 ## Portfolio website
 
-#### Access at: 
-> **[Ahmad](https://ahmxad.netlify.app/)**
+#### Access at:
+> **[Ahmad](https://ahmxad.github.io/PORTFOLIO/)**
 
-If you want to run it in your pc then do this:
+Plain HTML + CSS. No build step. Open `index.html` in a browser.
 
-- Clone the repo
-- run this in root folder:
-- - npm i
-- - npm run dev
+Hosting: GitHub Pages (Settings → Pages → Deploy from branch → `main` / root).
