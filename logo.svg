@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="668.12" height="925.907" viewBox="0 0 668.12 925.907">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="386.424" y1="75.141" x2="44.225" y2="784.113" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#dc0000"/>
+      <stop offset="1" stop-color="#f66800"/>
+    </linearGradient>
+  </defs>
+  <title>logo.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M25.79 107.756 C88.173 -149.36 425.312 128.453 478.214 173.973 C428.821 141.793 205.159 130.447 205.159 130.447 L485.2 427.504 L668.12 784.113 L522.07 682.023 L346.72 494.145 L260.465 494.145 L217.213 555.83 L272.509 710.382 L370.352 925.907 L217.213 890.459 C115.871 816.308 -67.799 493.497 25.79 107.756 Z M485.2 180.075 C485.2 180.075 482.753 177.879 478.214 173.973 C481.216 175.929 483.575 177.963 485.2 180.075 Z M134.979 303.425 C166.172 487.757 164.751 494.145 164.751 494.145 C164.751 494.145 224.302 395.609 296.621 427.504 Z" fill="url(#linear-gradient-1)"/>
+  </g>
+</svg>
